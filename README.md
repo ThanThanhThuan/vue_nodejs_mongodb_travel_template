@@ -6,6 +6,9 @@ BusTraveller is a full-stack web application for a travel agency. It transforms 
 and administrators can view booking records.
 Many thanks to the author of the template: https://themewagon.com/themes/bustraveller/
 
+<img width="1746" height="1050" alt="image" src="https://github.com/user-attachments/assets/cfde82d4-0341-4f63-af7a-2add440a4860" />
+
+
 **1. Technology Stack (MEVN)**
    
 Layer	Technology	Purpose
